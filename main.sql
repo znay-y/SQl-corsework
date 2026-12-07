@@ -96,6 +96,17 @@ INSERT INTO Countries (CountryID, CountryName, CountryGDP, CountryPopulation, Co
 (9, 'Canada', 1647126.00, 38008005, 9984670.00, 'Advanced'),
 (10, 'Australia', 1392687.00, 25687041, 7692024.00, 'Advanced');
 
+INSERT INTO Commnuitiies (CountryID, CommunityID, CommunityName, Population, Finance) VALUES
+(1, 1, 'London', 8982000, 100000000.00),
+(2, 2, 'New York City', 8419600, 150000000.00),
+(3, 3, 'Beijing', 21540000, 120000000.00),
+(4, 4, 'Mumbai', 12442373, 80000000.00),
+(5, 5, 'Berlin', 3769000, 90000000.00),
+(6, 6, 'Paris', 2148000, 95000000.00),
+(7, 7, 'São Paulo', 12330000, 70000000.00),
+(8, 8, 'Tokyo', 13929286, 110000000.00),
+(9, 9, 'Toronto', 2731571, 85000000.00),
+(10, 10, 'Sydney', 5312163, 75000000.00);
 
 INSERT INTO ClimateIsues(ClimateEventID, CountryID, EventName, Status,EstimatedDamageCost, SeverityLevel, IssueBudget, IssuesDate) VALUES
 (1, 1, 'Flooding', 'Ongoing', 5000000, 5, 3000000, '2026-01-15'),
