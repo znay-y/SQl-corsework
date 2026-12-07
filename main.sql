@@ -53,8 +53,6 @@ CREATE TABLE ClimateIsues(
     FOREIGN KEY (CountryID) REFERENCES Countries(CountryID)
 )
 
-
-
 -- Specialization of climate events for actions (renewable energy projects, reforestation, etc.)
 CREATE TABLE ClimateActions(
     ClimateEventID INT PRIMARY KEY,
@@ -82,7 +80,6 @@ CREATE TABLE COPEvents(
     eventDate DATE NOT NULL,
     FOREIGN KEY (CountryID) REFERENCES Countries(CountryID)
 )
-
 
 INSERT INTO Countries (CountryID, CountryName, CountryGDP, CountryPopulation, CountryArea, CountryDevelopment) VALUES
 (1, 'United Kingdom', 2825200.00, 67886011, 243610.00, 'Advanced'),
