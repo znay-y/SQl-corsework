@@ -26,9 +26,11 @@ CREATE TABLE Climate(
     AverageTemperature decimal(5, 2) NOT NULL,
     AirqualityIndex INT NOT NULL,
     RiverPollutionLevel INT NOT NULL,
+    DateRecorded DATE NOT NULL,
     FOREIGN KEY (CountryID) REFERENCES Countries(CountryID)
 )
 
+/*
 -- General table for issues and actions
 CREATE TABLE ClimateEvent(
     ClimateEventID INT PRIMARY KEY,
@@ -36,9 +38,14 @@ CREATE TABLE ClimateEvent(
     EventName VARCHAR(100) NOT NULL,
     Status VARCHAR(50) NOT NULL,
 )
+*/
 
 -- Specialization of climate events for issues (natrual disasters, pollution, etc.)
 CREATE TABLE ClimateIsues(
+    ClimateEventID INT PRIMARY KEY,
+    CountryID INT NOT NULL,
+    EventName VARCHAR(100) NOT NULL,
+    Status VARCHAR(50) NOT NULL,
     EstimatedDamageCost DECIMAL(18, 2) NOT NULL,
     SeverityLevel INT NOT NULL,
     IssueBudget DECIMAL(18, 2) NOT NULL,
@@ -48,6 +55,10 @@ CREATE TABLE ClimateIsues(
 
 -- Specialization of climate events for actions (renewable energy projects, reforestation, etc.)
 CREATE TABLE ClimateActions(
+    ClimateEventID INT PRIMARY KEY,
+    CountryID INT NOT NULL,
+    EventName VARCHAR(100) NOT NULL,
+    Status VARCHAR(50) NOT NULL,
     RequiredBudget DECIMAL(18, 2) NOT NULL,
     BudgetReceived DECIMAL(18, 2) NOT NULL,
     FOREIGN KEY (CountryID) REFERENCES Countries(CountryID)
