@@ -120,6 +120,18 @@ INSERT INTO ClimateIsues(ClimateEventID, CountryID, EventName, Status,EstimatedD
 (9, 9, 'Water Shortage', 'Ongoing', 1800000, 3, 1000000, '2026-09-05'),
 (10, 10, 'Landslide', 'Resolved', 3500000, 4, 2800000, '2026-10-11');
 
+INSERT INTO ClimateActions(ClimateEventID, CountryID, EventName, Status,RequiredBudget, BudgetReceived) VALUES
+(11, 1, 'Flood Defence Construction', 'In Progress', 3000000, 2000000),
+(12, 2, 'Electric Vehicle Programme', 'In Progress', 1500000, 1000000),
+(13, 3, 'Forest Restoration', 'Completed', 6000000, 6000000),
+(14, 4, 'Water Conservation Programme', 'Planned', 2500000, 800000),
+(15, 5, 'River Cleaning Project', 'In Progress', 900000, 600000),
+(16, 6, 'Coastal Protection Project', 'In Progress', 2000000, 1500000),
+(17, 7, 'Urban Tree Planting', 'Completed', 1800000, 1800000),
+(18, 8, 'Reforestation Programme', 'In Progress', 4000000, 2500000),
+(19, 9, 'Solar Powered Water Pumps', 'Planned', 1000000, 300000),
+(20, 10, 'Slope Stabilisation', 'Completed', 2800000, 2800000);
+
 INSERT INTO Climate(ClimateID, CountryID, AverageTemperature, AirqualityIndex, RiverPollutionLevel, DateRecorded) VALUES
 (1, 1, 15.5, 45, 30, '2026-01-01'),
 (2, 2, 12.3, 60, 40, '2026-02-01'),
