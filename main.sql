@@ -4,7 +4,7 @@ CREATE TABLE Countries(
     CountryName VARCHAR(100) NOT NULL,
     CountryGDP DECIMAL(18, 2) NOT NULL,
     CountryPopulation INT NOT NULL,
-    CountryArea DECIMAL(18, 2) NOT NULL
+    CountryArea DECIMAL(18, 2) NOT NULL,
     CountryDevelopment varchar(50) NOT NULL
 )
 
