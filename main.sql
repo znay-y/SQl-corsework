@@ -144,18 +144,6 @@ INSERT INTO Climate(ClimateID, CountryID, AverageTemperature, AirqualityIndex, R
 (9, 9, 14.8, 55, 30, '2026-09-01'),
 (10, 10, 19.3, 60, 40, '2026-10-01');
 
-INSERT INTO COPEvents(EventID, CountryID, Location, eventDate) VALUES
-(1, 1, 'London', '2026-11-01'),
-(2, 2, 'New York City', '2025-11-01'),
-(3, 3, 'Beijing', '2024-11-01'),
-(4, 4, 'Mumbai', '2023-11-01'),
-(5, 5, 'Berlin', '2022-11-01'),
-(6, 6, 'Paris', '2021-11-01'),
-(7, 7, 'São Paulo', '2020-11-01'),
-(8, 8, 'Tokyo', '2019-11-01'),
-(9, 9, 'Toronto', '2018-11-01'),
-(10, 10, 'Sydney', '2017-11-01');
-
 INSERT INTO Transactions(TransactionID, CountryID, amount, ClimateEventID) VALUES
 (1, 1, 2000000, 11),
 (2, 2, 1000000, 12),
@@ -167,3 +155,15 @@ INSERT INTO Transactions(TransactionID, CountryID, amount, ClimateEventID) VALUE
 (8, 8, 2500000, 18),
 (9, 9, 300000, 19),
 (10, 10, 2800000, 20);
+
+INSERT INTO COPEvents(EventID, CountryID, Location, eventDate) VALUES
+(1, 1, 'London', '2026-11-01'),
+(2, 2, 'New York City', '2025-11-01'),
+(3, 3, 'Beijing', '2024-11-01'),
+(4, 4, 'Mumbai', '2023-11-01'),
+(5, 5, 'Berlin', '2022-11-01'),
+(6, 6, 'Paris', '2021-11-01'),
+(7, 7, 'São Paulo', '2020-11-01'),
+(8, 8, 'Tokyo', '2019-11-01'),
+(9, 9, 'Toronto', '2018-11-01'),
+(10, 10, 'Sydney', '2017-11-01');
