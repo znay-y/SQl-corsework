@@ -10,8 +10,8 @@ CREATE TABLE Countries(
 
 -- Stores information about the communities in a given country
 CREATE TABLE Commnuitiies(
-    CountryID INT PRIMARY KEY,
-    CommunityID INT NOT NULL,
+    CommunityID INT PRIMARY KEY,
+    CountryID INT NOT NULL,
     CommunityName VARCHAR(100) NOT NULL,
     Population INT NOT NULL,
     Finance DECIMAL(18, 2) NOT NULL,
@@ -167,3 +167,4 @@ INSERT INTO COPEvents(EventID, CountryID, Location, eventDate) VALUES
 (8, 8, 'Tokyo', '2019-11-01'),
 (9, 9, 'Toronto', '2018-11-01'),
 (10, 10, 'Sydney', '2017-11-01');
+
