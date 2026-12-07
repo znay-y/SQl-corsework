@@ -119,3 +119,15 @@ INSERT INTO ClimateIsues(ClimateEventID, CountryID, EventName, Status,EstimatedD
 (8, 8, 'Deforestation', 'Ongoing', 6000000, 5, 4000000, '2026-08-22'),
 (9, 9, 'Water Shortage', 'Ongoing', 1800000, 3, 1000000, '2026-09-05'),
 (10, 10, 'Landslide', 'Resolved', 3500000, 4, 2800000, '2026-10-11');
+
+INSERT INTO Climate(ClimateID, CountryID, AverageTemperature, AirqualityIndex, RiverPollutionLevel, DateRecorded) VALUES
+(1, 1, 15.5, 45, 30, '2026-01-01'),
+(2, 2, 12.3, 60, 40, '2026-02-01'),
+(3, 3, 20.1, 70, 50, '2026-03-01'),
+(4, 4, 25.4, 55, 35, '2026-04-01'),
+(5, 5, 10.2, 50, 25, '2026-05-01'),
+(6, 6, 18.7, 65, 45, '2026-06-01'),
+(7, 7, 22.9, 75, 55, '2026-07-01'),
+(8, 8, 16.4, 40, 20, '2026-08-01'),
+(9, 9, 14.8, 55, 30, '2026-09-01'),
+(10, 10, 19.3, 60, 40, '2026-10-01');
