@@ -73,3 +73,11 @@ CREATE TABLE Transactions(
     ClimateEventID INT NOT NULL,
     FOREIGN KEY (ClimateEventID) REFERENCES ClimateEvent(ClimateEventID)
 )
+
+CREATE TABLE COPEvents(
+    EventID INT PRIMARY KEY,
+    CountryID INT NOT NULL,
+    Location VARCHAR(100) NOT NULL,
+    eventDate DATE NOT NULL,
+    FOREIGN KEY (CountryID) REFERENCES Countries(CountryID)
+)
