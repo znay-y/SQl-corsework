@@ -155,3 +155,15 @@ INSERT INTO COPEvents(EventID, CountryID, Location, eventDate) VALUES
 (8, 8, 'Tokyo', '2019-11-01'),
 (9, 9, 'Toronto', '2018-11-01'),
 (10, 10, 'Sydney', '2017-11-01');
+
+INSERT INTO Transactions(TransactionID, CountryID, amount, ClimateEventID) VALUES
+(1, 1, 2000000, 11),
+(2, 2, 1000000, 12),
+(3, 3, 6000000, 13),
+(4, 4, 800000, 14),
+(5, 5, 600000, 15),
+(6, 6, 1500000, 16),
+(7, 7, 1800000, 17),
+(8, 8, 2500000, 18),
+(9, 9, 300000, 19),
+(10, 10, 2800000, 20);
