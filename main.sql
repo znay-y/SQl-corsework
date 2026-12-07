@@ -30,8 +30,9 @@ CREATE TABLE Climate(
     FOREIGN KEY (CountryID) REFERENCES Countries(CountryID)
 )
 
-/*
 -- General table for issues and actions
+/*
+
 CREATE TABLE ClimateEvent(
     ClimateEventID INT PRIMARY KEY,
     CountryID INT NOT NULL,
