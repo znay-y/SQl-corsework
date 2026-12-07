@@ -54,6 +54,8 @@ CREATE TABLE ClimateIsues(
     FOREIGN KEY (CountryID) REFERENCES Countries(CountryID)
 )
 
+
+
 -- Specialization of climate events for actions (renewable energy projects, reforestation, etc.)
 CREATE TABLE ClimateActions(
     ClimateEventID INT PRIMARY KEY,
@@ -94,3 +96,16 @@ INSERT INTO Countries (CountryID, CountryName, CountryGDP, CountryPopulation, Co
 (8, 'Japan', 5081770.00, 125960000, 377975.00, 'Advanced'),
 (9, 'Canada', 1647126.00, 38008005, 9984670.00, 'Advanced'),
 (10, 'Australia', 1392687.00, 25687041, 7692024.00, 'Advanced');
+
+
+INSERT INTO ClimateIsues(ClimateEventID, CountryID, EventName, Status,EstimatedDamageCost, SeverityLevel, IssueBudget, IssuesDate) VALUES
+(1, 1, 'Flooding', 'Ongoing', 5000000, 5, 3000000, '2026-01-15'),
+(2, 2, 'Air Pollution', 'Ongoing', 2000000, 4, 1500000, '2026-02-10'),
+(3, 3, 'Wildfires', 'Resolved', 8000000, 5, 6000000, '2026-03-12'),
+(4, 4, 'Drought', 'Ongoing', 4500000, 4, 2500000, '2026-04-20'),
+(5, 5, 'River Pollution', 'Ongoing', 1200000, 3, 900000, '2026-05-08'),
+(6, 6, 'Coastal Erosion', 'Ongoing', 3000000, 4, 2000000, '2026-06-14'),
+(7, 7, 'Heatwave', 'Resolved', 2500000, 4, 1800000, '2026-07-19'),
+(8, 8, 'Deforestation', 'Ongoing', 6000000, 5, 4000000, '2026-08-22'),
+(9, 9, 'Water Shortage', 'Ongoing', 1800000, 3, 1000000, '2026-09-05'),
+(10, 10, 'Landslide', 'Resolved', 3500000, 4, 2800000, '2026-10-11');
