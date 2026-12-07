@@ -4,7 +4,7 @@ CREATE TABLE Countries(
     CountryName VARCHAR(100) NOT NULL,
     CountryGDP DECIMAL(18, 2) NOT NULL,
     CountryPopulation INT NOT NULL,
-    CountryArea DECIMAL(18, 2) NOT NULL
+    CountryArea DECIMAL(18, 2) NOT NULL,
     CountryDevelopment varchar(50) NOT NULL
 )
 
@@ -167,4 +167,5 @@ INSERT INTO COPEvents(EventID, CountryID, Location, eventDate) VALUES
 (8, 8, 'Tokyo', '2019-11-01'),
 (9, 9, 'Toronto', '2018-11-01'),
 (10, 10, 'Sydney', '2017-11-01');
+
 
